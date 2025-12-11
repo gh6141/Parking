@@ -1,0 +1,53 @@
+# ========== Unity ==========
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Mm]emoryCaptures/
+
+# Visual Studio / Rider
+.vs/
+*.csproj
+*.sln
+*.user
+*.unityproj
+*.pidb
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+*.DS_Store
+
+# Cache
+UnityPackageManager/
+UserSettings/
+.project
+.idea/
+*.tmproj
+*.booproj
+*.userprefs
+
+# Auto-generated
+*.apk
+*.aab
+*.unitypackage
+*.meta~
+
+# Crash reports
+sysinfo.txt
+
+# ========== OS Files ==========
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Mac
+.DS_Store
+.DS_Store?
+.AppleDouble
+.LSOverride
